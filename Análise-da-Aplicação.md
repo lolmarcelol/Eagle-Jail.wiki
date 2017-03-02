@@ -16,25 +16,23 @@
 2.4. Quais são as relações entre os Atores e Casos de Uso?
 
 Caso de uso visão geral
-
-https://drive.google.com/open?id=0B-h0qz2StlnULW5ncEdFWFBtTDA
+![](https://dl.dropboxusercontent.com/u/168408130/caso%20de%20uso%20geral.jpg)
 
 Casos de uso individuais
 
 UC1 - Gerenciar de entrada de presos
 
-https://drive.google.com/file/d/0B-h0qz2StlnUUG1RcjQ5cG1yNzA/view?usp=sharing
+![](https://dl.dropboxusercontent.com/u/168408130/casos%20de%20uso%20individual%20%20-%20gerencia%20entrada%20de%20preso%20uc1.jpg)
 
 UC2 - Receber preso
 
-https://drive.google.com/open?id=0B-h0qz2StlnUSHZMb09qMmtJQVE
-
+![](https://dl.dropboxusercontent.com/u/168408130/casos%20de%20uso%20individual%20-%20receber%20preso%20uc2.jpg)
 UC3 - Realizar consultar
 
-https://drive.google.com/file/d/0B-h0qz2StlnUYjZlTWpPbndtbms/view?usp=sharing
+![](https://dl.dropboxusercontent.com/u/168408130/casos%20de%20uso%20individual%20-%20realizar%20consulta%20uc3.jpg)
 
 UC4 - Realizar visita
-https://drive.google.com/file/d/0B-h0qz2StlnUVVNFVnN3VkNCaHM/view?usp=sharing
+![](https://dl.dropboxusercontent.com/u/168408130/casos%20de%20uso%20individual%20-%20realizar%20visita%20uc4.jpg)
 
 2.5. Quais são os fluxos principais e alternativos?
 
