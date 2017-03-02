@@ -16,4 +16,5 @@ Concepção do projeto Eagle Jail:
      <br> Agilizar os processos penitenciários 
 
 <b>1.6. Como ele funcionará?</b>
-     <br> Todas as operações relacionadas a presos, visitantes e serviços de uma cadeia convencional
+     <br> Todas as operações relacionadas a presos, visitantes e serviços de uma cadeia convencional como por exemplo:
+crud de presos e funcionarios, registrar ocorrencias e serviços de saude, educação e segurança
