@@ -12,8 +12,8 @@ Concepção do projeto Eagle Jail:
 <b>1.4. Quando ele será utilizado?</b>
     <br> Todas as operações relacionadas a presos, visitantes e serviços de uma cadeia convencional 
 
-<b>1.5. Por que ele é necessário?
-     <br> Agilizar os processos penitenciários </b>
+<b>1.5. Por que ele é necessário?</b>
+     <br> Agilizar os processos penitenciários 
 
-1.6. Como ele funcionará?
+<b>1.6. Como ele funcionará?</b>
      
