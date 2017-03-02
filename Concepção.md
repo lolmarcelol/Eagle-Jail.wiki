@@ -1,18 +1,18 @@
 Concepção do projeto Eagle Jail:
 
 1.1. Para quem é o sistema?
-    Prisões de nivel estadual
+    a> Prisões de nivel estadual
 
 1.2. Que problemas ele resolverá?
-    Melhorar a agilidade, flexibilidade e organização aos agentes penitenciários estaduais e manter o diretor ou o agente em serviço informado sobre o estado de manutenção dos detentos
+    a> Melhorar a agilidade, flexibilidade e organização aos agentes penitenciários estaduais e manter o diretor ou o agente em serviço informado sobre o estado de manutenção dos detentos
 
 1.3. Onde ele será utilizado?
-    Nas prisões do estado do Paraná
+    a> Nas prisões do estado do Paraná
 
 1.4. Quando ele será utilizado?
-    Todas as operações relacionadas a presos, visitantes e serviços de uma cadeia convencional 
+    a> Todas as operações relacionadas a presos, visitantes e serviços de uma cadeia convencional 
 1.5. Por que ele é necessário?
-     Agilizar os processos penitenciários 
+     a> Agilizar os processos penitenciários 
 
 1.6. Como ele funcionará?
      
