@@ -10,10 +10,10 @@ Concepção do projeto Eagle Jail:
     <br> Nas prisões do estado do Paraná
 
 <b>1.4. Quando ele será utilizado?</b>
-    <br> Todas as operações relacionadas a presos, visitantes e serviços de uma cadeia convencional 
+     ------/--------/--------
 
 <b>1.5. Por que ele é necessário?</b>
      <br> Agilizar os processos penitenciários 
 
 <b>1.6. Como ele funcionará?</b>
-     
+     <br> Todas as operações relacionadas a presos, visitantes e serviços de uma cadeia convencional
