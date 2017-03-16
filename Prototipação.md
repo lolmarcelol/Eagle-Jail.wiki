@@ -6,7 +6,7 @@ https://www.dropbox.com/s/krfjmp27szbf0d5/17101937_10206395432403860_1100072596_
 
 https://www.dropbox.com/s/swdbl3kyodt2i2b/17105379_10206395410203305_2021925551_n.png?dl=0
 
-<b>Relatorio</b>
+<b>Relatorios</b>
 
 * Relatorio de ocorrencias
 https://www.dropbox.com/s/ugkro3px1leumlp/17141188_10206395430643816_1969500786_n.jpg?dl=0
