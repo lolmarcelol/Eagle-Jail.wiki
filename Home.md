@@ -1,37 +1,54 @@
 Data Objetivo Nota
 
-24/fev Definição das Equipes
+<strike><b>24/fev Definição das Equipes
 
-03/mar Criação de Conta no GitHub
+<strike><b>03/mar Criação de Conta no GitHub
 
-10/mar Prototipação das Principais Telas do Sistema 1,0
+<strike><b>10/mar Prototipação das Principais Telas do Sistema 1,0
 
-17/mar Diagrama de Caso de Uso Visão Geral 1,0
+<strike><b>17/mar Diagrama de Caso de Uso Visão Geral 1,0
 
-24/mar Diagrama de Classe (Model + DAO + Controller) 1,0
+<b>24/mar Diagrama de Classe 1,0
+ 
+Model 
 
-31/mar Diagrama Entidade-Relacionamento 1,5
+DAO 
 
-07/abr Diagrama de Sequência (2 Casos de Uso) 1,5
+Controller 
 
-14/abr Desenvolvimento Model + DAO 2,0
+<b>31/mar Diagrama Entidade-Relacionamento 1,5
 
-21/abr Desenvolvimento Controller + Login 2,0
+<b>07/abr Diagrama de Sequência (2 Casos de Uso) 1,5
+UC1
 
-28/abr Entrega - Bimestre 01
+  <strike>caso de uso
 
-05/mai Desenvolvimento Junit 2,0
-12/mai
+  diagrama de sequencia
 
-19/mai Desenvolvimento Webservices 2,0
-26/mai
+UC2
 
-02/jun Desenvolvimento Tela (Caso de Uso 1) 2,0
+  <strike>caso de uso
 
-09/jun Desenvolvimento Tela (Caso de Uso 2) 2,0
+  diagrama de sequencia
 
-16/jun Desenvolvimento Tela (Caso de Uso 3) 2,0
+<b>14/abr Desenvolvimento Model + DAO 2,0
 
-23/jun Entrega - Bimestre 02
+<b>21/abr Desenvolvimento Controller + Login 2,0
 
-30/jun Entrega - Exame
+<b>28/abr Entrega - Bimestre 01
+
+<b>05/mai Desenvolvimento Junit 2,0
+<b>12/mai
+
+<b>19/mai Desenvolvimento Webservices 2,0
+<b>26/mai
+
+<b>02/jun Desenvolvimento Tela (Caso de Uso 1) 2,0
+
+<b>09/jun Desenvolvimento Tela (Caso de Uso 2) 2,0
+
+<b>16/jun Desenvolvimento Tela (Caso de Uso 3) 2,0
+
+<b>23/jun Entrega - Bimestre 02
+
+<b>30/jun Entrega - Exame
