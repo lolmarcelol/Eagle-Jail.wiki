@@ -1,5 +1,5 @@
 Data Objetivo Nota
-03/mar Criação de Conta no GitHub
+
 10/mar Prototipação das Principais Telas do Sistema 1,0
 17/mar Diagrama de Caso de Uso Visão Geral 1,0
 24/mar Diagrama de Classe (Model + DAO + Controller) 1,0
@@ -9,9 +9,7 @@ Data Objetivo Nota
 21/abr Desenvolvimento Controller + Login 2,0
 28/abr Entrega - Bimestre 01
 05/mai Desenvolvimento Junit 2,0
-12/mai
 19/mai Desenvolvimento Webservices 2,0
-26/mai
 02/jun Desenvolvimento Tela (Caso de Uso 1) 2,0
 09/jun Desenvolvimento Tela (Caso de Uso 2) 2,0
 16/jun Desenvolvimento Tela (Caso de Uso 3) 2,0
