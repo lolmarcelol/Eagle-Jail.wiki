@@ -1,5 +1,4 @@
 Data Objetivo Nota
-24/fev Definição das Equipes
 03/mar Criação de Conta no GitHub
 10/mar Prototipação das Principais Telas do Sistema 1,0
 17/mar Diagrama de Caso de Uso Visão Geral 1,0
