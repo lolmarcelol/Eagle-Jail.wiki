@@ -2,7 +2,12 @@
 
 <b> 24/mar ( 5,0 Pontos)
 
-Diagrama de Classe (View + Model + DAO + Controller) 
+Diagrama de Classe View
+<strike> Model
+
+DAO
+
+Controller
 
 Diagrama de Componentes
 
