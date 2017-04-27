@@ -17,7 +17,7 @@
 ![](https://github.com/lolmarcelol/Eagle-Jail/blob/master/JavaApplication6/Imagens/tela%20cadastro%20preso.png)
 
 * Cadastro de visitantes
-![](https://github.com/lolmarcelol/Eagle-Jail/blob/master/JavaApplication6/Imagens/tela%20cadastro%20preso.png)
+![](https://github.com/lolmarcelol/Eagle-Jail/blob/master/JavaApplication6/Imagens/tela%20cadastro%20visitante.png)
 
 * Cadastro de funcionarios
 ![](https://github.com/lolmarcelol/Eagle-Jail/blob/master/JavaApplication6/Imagens/tela%20cadastro%20funcionario.png)
